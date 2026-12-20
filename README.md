@@ -2,7 +2,7 @@
 
 A free check that looks for **forgotten API keys in the whole history** of your public GitHub or GitLab repositories. Not only in today's files: in every old commit, on every branch.
 
-Why it exists: a key was committed to a public repository by accident, the file was deleted the next day, and the key stayed in git history. Eleven months later strangers found it and spent $4,427.85 in four days (December 16 to 19, 2026). Deleting a file does not delete it from history. This tool helps you find such keys before someone else does.
+Why it exists: a key was committed to a public repository by accident, the file was deleted the next day, and the key stayed in git history. Eleven months later strangers found it and spent $4,431.28 in four days (December 16 to 19, 2026). Deleting a file does not delete it from history. This tool helps you find such keys before someone else does.
 
 It is made for people who are not security experts. You don't install anything. It runs inside your own private copy, on GitHub's or GitLab's machines, and the report is visible only to you.
 
