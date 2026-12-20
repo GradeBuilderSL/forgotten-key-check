@@ -2,7 +2,17 @@
 
 A free check that looks for **forgotten API keys in the whole history** of your public GitHub or GitLab repositories. Not only in today's files: in every old commit, on every branch.
 
-Why it exists: a key was committed to a public repository by accident, the file was deleted the next day, and the key stayed in git history. Eleven months later strangers found it and spent $4,431.28 in four days (December 16 to 19, 2026). Deleting a file does not delete it from history. This tool helps you find such keys before someone else does.
+## Three steps on GitHub
+
+1. Click [**Use this template**](https://github.com/GradeBuilderSL/forgotten-key-check/generate) and create a **Private** copy under your account. In a public copy the check refuses to run.
+2. In your copy open **Actions** (press the button to enable workflows if GitHub asks), choose **Forgotten Key Check** and press **Run workflow**.
+3. Open the finished run and read the report under **Summary**. If there is a key in it, turn the key off at the service first, then clean up.
+
+Details are [below](#run-it-on-github-about-3-minutes). On GitLab? [Go here](#run-it-on-gitlab).
+
+## Why it exists
+
+A key was committed to a public repository by accident, the file was deleted the next day, but the key was not revoked and stayed in git history. Eleven months later someone else used it and spent $4,431.28 in four days (December 16 to 19, 2026). Deleting a file does not delete it from history. This tool helps you find such keys before someone else does. [The full story and a guide](https://gradebuilder.eu/en/leak-check/).
 
 It is made for people who are not security experts. You don't install anything. It runs inside your own private copy, on GitHub's or GitLab's machines, and the report is visible only to you.
 
